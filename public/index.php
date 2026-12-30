@@ -35,6 +35,7 @@ $routes = [
         '/users'     => 'protected:UserController::list',
         '/import'    => 'protected:ImportController::form',
         '/places'    => 'protected:PlaceController::list',
+        '/year-review' => 'protected:YearReviewController::page',
         // API (protected)
         '/api/locations' => 'protected:ApiController::locations',
         '/api/places'        => 'protected:PlaceController::apiList',
@@ -45,6 +46,7 @@ $routes = [
         '/api/poi-image' => 'protected:ApiController::poiImage',
         '/api/shared-locations' => 'protected:ApiController::sharedLocations',
         '/api/config-drift' => 'protected:ApiController::configDrift',
+        '/api/year-review' => 'protected:YearReviewController::api',
         '/api/device-config' => 'ApiController::deviceConfig', // public: validated by tid+token
     ],
     'POST' => [

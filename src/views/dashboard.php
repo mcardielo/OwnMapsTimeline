@@ -6,6 +6,7 @@
     <a href="/devices" class="stat-pill hover:shadow-md transition text-blue-600">📱 Devices</a>
     <a href="/places" class="stat-pill hover:shadow-md transition text-green-600">📍 Places</a>
     <a href="/import" class="stat-pill hover:shadow-md transition text-gray-600">📂 Import</a>
+    <a href="/year-review" class="stat-pill hover:shadow-md transition text-purple-600">🎬 Year Review</a>
     <?php if ($isAdmin): ?>
     <a href="/users" class="stat-pill hover:shadow-md transition text-gray-600">👥 Users</a>
     <?php endif; ?>
