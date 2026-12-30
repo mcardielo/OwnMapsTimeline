@@ -1,5 +1,5 @@
-# Fat container: PHP-FPM 8.3 Alpine + Nginx + Supervisor
-FROM php:8.3-fpm-alpine
+# Fat container: PHP-FPM 8.4 Alpine + Nginx + Supervisor
+FROM php:8.4-fpm-alpine
 
 LABEL org.opencontainers.image.title="OwnMapsTimeline"
 LABEL org.opencontainers.image.description="A OwnTracks companion server and Google Maps Timeline replacement. Receive GPS location data via webhook, visualize your tracks on an interactive map, and manage multiple users and devices, all in a single Docker container."
@@ -42,6 +42,7 @@ RUN { \
     echo "opcache.enable = 1"; \
     echo "opcache.memory_consumption = 64"; \
     echo "opcache.max_accelerated_files = 4000"; \
+    echo "session.upload_progress.enabled = 0"; \
     } > /usr/local/etc/php/conf.d/owntracks.ini
 
 # PHP-FPM pool config: more workers + ondemand for stability
